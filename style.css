@@ -1,0 +1,66 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #e0e0e0;
+  font-family: "Times New Roman", serif;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#app {
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+}
+
+#texto {
+  font-size: 22px;
+  margin-bottom: 20px;
+  cursor: default;
+}
+
+/* pista sutil */
+#texto::selection {
+  background: transparent;
+  text-shadow: 0 0 8px white;
+}
+
+input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #444;
+  color: white;
+  font-size: 18px;
+  text-align: center;
+  width: 100%;
+  outline: none;
+}
+
+button {
+  background: none;
+  border: 1px solid #444;
+  color: white;
+  padding: 10px;
+  margin: 6px;
+  cursor: pointer;
+}
+
+/* SOMENTE A RESPOSTA CORRETA REAGE */
+button[data-correto="true"]:hover {
+  text-shadow: 0 0 10px white;
+  border-color: white;
+}
+
+.hidden {
+  display: none;
+}
+
+#simbolo {
+  max-width: 70%;
+}
